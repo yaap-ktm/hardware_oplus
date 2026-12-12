@@ -1,0 +1,10 @@
+//
+// SPDX-FileCopyrightText: 2025-2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_headers {
+    name: "vendor.oplus.hardware.touch-headers",
+    vendor_available: true,
+    export_include_dirs: ["touch-headers"],
+}
